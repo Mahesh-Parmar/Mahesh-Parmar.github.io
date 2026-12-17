@@ -1,0 +1,19 @@
+title: "Mahesh Parmar"
+description: "Cybersecurity portfolio, vulnerability research, and technical write-ups."
+url: "https://mahesh-parmar.github.io"
+baseurl: ""
+timezone: Asia/Kolkata
+markdown: kramdown
+permalink: /:categories/:year/:month/:day/:title/
+theme: minima
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+header_pages:
+  - about.md
+  - research.md
+  - projects.md
+  - writeups.md
+exclude:
+  - README.md
+  - writeup-templates

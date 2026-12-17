@@ -1,0 +1,12 @@
+---
+layout: default
+---
+<article class="article">
+  <p class="eyebrow">TECHNICAL WRITE-UP</p>
+  <h1>{{ page.title }}</h1>
+  <p class="post-meta">{{ page.date | date: "%d %B %Y" }}{% if page.categories %} · {{ page.categories | join: " / " }}{% endif %}</p>
+  {% if page.description %}<p class="lede">{{ page.description }}</p>{% endif %}
+  <div class="article-body">{{ content }}</div>
+  <hr>
+  <p><a href="{{ '/writeups/' | relative_url }}">← Back to all write-ups</a></p>
+</article>

@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1020">
+  {% seo %}
+  <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+  <link rel="alternate" type="application/atom+xml" title="{{ site.title }}" href="{{ '/feed.xml' | relative_url }}">
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="{{ '/' | relative_url }}"><span class="mark">MP</span> Mahesh Parmar<span class="accent">.</span></a>
+  <nav>
+    <a href="{{ '/about/' | relative_url }}">About</a>
+    <a href="{{ '/research/' | relative_url }}">Research</a>
+    <a href="{{ '/projects/' | relative_url }}">Projects</a>
+    <a href="{{ '/writeups/' | relative_url }}">Write-ups</a>
+    <a href="https://github.com/Mahesh-Parmar">GitHub ↗</a>
+  </nav>
+</header>
+<main class="wrap">{{ content }}</main>
+<footer class="footer"><span>© {{ site.time | date: "%Y" }} Mahesh Parmar</span><span>Built with Jekyll · Hosted on GitHub Pages</span></footer>
+</body>
+</html>

@@ -1,0 +1,29 @@
+---
+layout: default
+---
+<section class="hero">
+  <p class="eyebrow">CYBERSECURITY · RESEARCH · ENGINEERING</p>
+  <h1>Securing systems.<br><span>Understanding what breaks them.</span></h1>
+  <p class="lede">I'm Mahesh Parmar, a cybersecurity professional focused on penetration testing, Windows and Active Directory security, vulnerability research, and exploit development.</p>
+  <p class="actions"><a class="button" href="{{ '/writeups/' | relative_url }}">Explore write-ups ↗</a> <a class="button secondary" href="https://github.com/Mahesh-Parmar">GitHub ↗</a></p>
+</section>
+<section class="content-section">
+  <h2>Areas of focus</h2>
+  <div class="cards">
+    <article><h3>Offensive security</h3><p>Web, mobile, and network assessment in authorized environments.</p></article>
+    <article><h3>Windows & Active Directory</h3><p>Kerberos, domain security, Windows internals, and defensive analysis.</p></article>
+    <article><h3>Vulnerability research</h3><p>Root-cause analysis, debugging, fuzzing, and technical documentation.</p></article>
+    <article><h3>Infrastructure security</h3><p>Linux/VPS hardening, secure configuration, and VPN deployment.</p></article>
+  </div>
+</section>
+<section class="content-section">
+  <div class="section-title"><h2>Latest write-ups</h2><a href="{{ '/writeups/' | relative_url }}">All articles →</a></div>
+  {% for post in site.posts limit:4 %}
+    <article class="post-preview">
+      <p class="post-meta">{{ post.date | date: "%d %b %Y" }} · {{ post.categories | join: " / " }}</p>
+      <h3><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h3>
+      <p>{{ post.description | default: post.excerpt | strip_html | truncate: 180 }}</p>
+    </article>
+  {% endfor %}
+  {% if site.posts.size == 0 %}<p>Your first article will appear here after you add a post to <code>_posts/</code>.</p>{% endif %}
+</section>
