@@ -4,8 +4,6 @@ title: Research
 permalink: /research/
 ---
 
-# Research
-
 This page collects research notes and technical investigations. Add an article to `_posts/` with a relevant category such as `cve-research`, `windows`, `active-directory`, or `malware-analysis` to have it appear in the write-up archive.
 
 ## Current research themes
