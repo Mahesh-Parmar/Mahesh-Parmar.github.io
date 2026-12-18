@@ -4,7 +4,6 @@ title: Write-ups
 permalink: /writeups/
 ---
 
-# Technical write-ups
 
 Browse practical notes, CTF walkthroughs, vulnerability research, and security engineering articles.
 
