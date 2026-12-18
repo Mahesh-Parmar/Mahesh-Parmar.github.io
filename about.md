@@ -1,10 +1,8 @@
 ---
 layout: page
-title: About
+title: About Me
 permalink: /about/
 ---
-
-# About me
 
 I'm Mahesh Parmar, a cybersecurity professional interested in practical security engineering and research.
 
