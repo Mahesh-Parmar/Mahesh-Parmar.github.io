@@ -4,8 +4,6 @@ title: Projects
 permalink: /projects/
 ---
 
-# Projects
-
 ## Active Directory and Kerberos security research
 
 A research and tooling direction focused on identifying risky Kerberos configurations, enumerating service principal names, reviewing delegation, and developing defensive detection heuristics.
