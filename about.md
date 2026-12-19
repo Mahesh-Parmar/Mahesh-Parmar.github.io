@@ -10,7 +10,7 @@ My work and learning span penetration testing, Windows and Active Directory secu
 
 ## Technical interests
 
-- Web, mobile, and network penetration testing
+- Web, and network penetration testing
 - Active Directory and Kerberos security
 - Windows internals and debugging
 - Reverse engineering and fuzzing
