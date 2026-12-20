@@ -1,5 +1,19 @@
 #!/usr/bin/env bash
 
+#!/bin/bash
+set -e
+
+echo "Current user:"
+whoami
+
+echo "Bundler directory permissions:"
+ls -ld /usr/local/bundle
+ls -ld /usr/local/bundle/cache
+
+bundle install
+
+echo "Jekyll dependencies installed!"
+
 if [ -f package.json ]; then
   bash -i -c "nvm install --lts && nvm install-latest-npm"
   npm i
@@ -16,3 +30,5 @@ sed -i -E "s/^(plugins=\()(git)(\))/\1\2 zsh-syntax-highlighting zsh-autosuggest
 
 # Avoid git log use less
 echo -e "\nunset LESS" >>~/.zshrc
+
+
