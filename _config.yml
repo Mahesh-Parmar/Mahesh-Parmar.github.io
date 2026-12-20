@@ -16,7 +16,7 @@ timezone: Asia/Kolkata
 
 title: Mahesh Parmar # the main title
 
-tagline: Cybersecurity Research · Technical Write-ups # it will display as the subtitle
+tagline: Cybersecurity Research # it will display as the subtitle
 
 description: >- # used by seo meta and the atom feed
   Technical notes on penetration testing, Active Directory security, vulnerability research, reverse engineering, and malware analysis.
