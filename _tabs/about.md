@@ -21,5 +21,5 @@ This site is my technical notebook: detailed CTF write-ups, vulnerability analys
 ## Find me
 
 - [GitHub](https://github.com/Mahesh-Parmar)
-- [LinkedIn](https:://www.linkedin.com/in/maheshkparmar)
+- [LinkedIn](https://www.linkedin.com/in/maheshkparmar)
 - [HackTheBox](https://profile.hackthebox.com/profile/019ed55b-9f10-71ba-b7c9-4a8ef23159ef?utm_medium=copy_url)
